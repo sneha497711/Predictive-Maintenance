@@ -10,7 +10,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from typing import Optional, List
 
-from backend.app.database import get_db_connection, init_db
+from app.database import get_db_connection, init_db
 
 # Initialize database on startup
 init_db()
