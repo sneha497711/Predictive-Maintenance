@@ -37,7 +37,7 @@ const Dashboard = ({ machines }) => {
   useEffect(() => {
     const fetchSummary = async () => {
       try {
-        const res = await axios.get('http://127.0.0.1:8000/api/dashboard/summary');
+        const res = await axios.get('http://https://predictive-maintenance-backend-w17a.onrender.com/api/dashboard/summary');
         setSummary(res.data);
       } catch (err) {
         console.error("Error loading dashboard summary:", err);

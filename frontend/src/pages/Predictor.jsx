@@ -42,7 +42,7 @@ const Predictor = ({ machines, updateMachineData }) => {
     setRpaSteps([]);
     
     try {
-      const response = await axios.post('http://127.0.0.1:8000/api/predict', {
+      const response = await axios.post('http://https://predictive-maintenance-backend-w17a.onrender.com/api/predict', {
         machine_id: selectedMachineId,
         temperature: parseFloat(temp),
         vibration: parseFloat(vib),
@@ -80,7 +80,7 @@ const Predictor = ({ machines, updateMachineData }) => {
     
     try {
       // Trigger RPA run in backend
-      const res = await axios.post('http://127.0.0.1:8000/api/rpa/run', {
+      const res = await axios.post('http://https://predictive-maintenance-backend-w17a.onrender.com/api/rpa/run', {
         machine: selectedMachineId,
         prediction: result.prediction,
         recommendation: result.recommendation,
@@ -120,7 +120,7 @@ const Predictor = ({ machines, updateMachineData }) => {
           if (idx === steps.length - 1) {
             setTimeout(async () => {
               try {
-                await axios.put(`http://127.0.0.1:8000/api/logs/${log_id}`, { status: 'Completed' });
+                await axios.put(`http://https://predictive-maintenance-backend-w17a.onrender.com/api/logs/${log_id}`, { status: 'Completed' });
                 setRpaCompleted(true);
               } catch (err) {
                 console.error("Error updating log status:", err);

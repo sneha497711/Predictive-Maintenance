@@ -28,7 +28,7 @@ const MaintenanceLogs = () => {
   const fetchLogs = async () => {
     setLoading(true);
     try {
-      const res = await axios.get(`http://127.0.0.1:8000/api/logs${searchQuery ? `?search=${searchQuery}` : ''}`);
+      const res = await axios.get(`http://https://predictive-maintenance-backend-w17a.onrender.com/api/logs${searchQuery ? `?search=${searchQuery}` : ''}`);
       setLogs(res.data);
     } catch (err) {
       console.error("Error loading logs:", err);
@@ -74,7 +74,7 @@ const MaintenanceLogs = () => {
     }
     setSubmitting(true);
     try {
-      await axios.post('http://127.0.0.1:8000/api/logs', {
+      await axios.post('http://https://predictive-maintenance-backend-w17a.onrender.com/api/logs', {
         machine,
         prediction,
         recommendation,
