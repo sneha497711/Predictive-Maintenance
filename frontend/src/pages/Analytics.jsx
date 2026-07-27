@@ -19,7 +19,7 @@ const Analytics = () => {
   useEffect(() => {
     const fetchAnalytics = async () => {
       try {
-        const res = await axios.get('http://https://predictive-maintenance-backend-w17a.onrender.com/api/analytics');
+        const res = await axios.get('https://predictive-maintenance-backend-w17a.onrender.com/api/analytics');
         setMetrics(res.data);
       } catch (err) {
         console.error("Error fetching analytics:", err);
