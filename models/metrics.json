@@ -1,0 +1,38 @@
+{
+    "accuracy": 0.99,
+    "precision": 0.9900492198214123,
+    "recall": 0.99,
+    "f1_score": 0.9899693291146066,
+    "confusion_matrix": {
+        "labels": [
+            "Healthy",
+            "Warning",
+            "Failure"
+        ],
+        "matrix": [
+            [
+                219,
+                3,
+                1
+            ],
+            [
+                1,
+                620,
+                0
+            ],
+            [
+                0,
+                5,
+                151
+            ]
+        ]
+    },
+    "feature_importances": {
+        "Pressure": 0.25793153937240415,
+        "Vibration": 0.1950011616598025,
+        "Running_Hours": 0.1763769656390065,
+        "Temperature": 0.16024966648469285,
+        "Current": 0.15369025929116983,
+        "Humidity": 0.056750407552924036
+    }
+}

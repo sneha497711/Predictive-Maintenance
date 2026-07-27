@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Backend
+backend/__pycache__/
+
+# Frontend
+frontend/node_modules/
+
+# Environment Variables
+.env
+
+# Build Files
+dist/
+build/
+
+# Database
+*.db
+*.sqlite3
